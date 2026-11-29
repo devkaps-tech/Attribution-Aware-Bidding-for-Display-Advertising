@@ -1,0 +1,225 @@
+{
+  "best_curve": "weibull",
+  "curve_table": [
+    {
+      "curve": "exp (paper)",
+      "params": 1.0,
+      "fit NLL": 0.8839246852785726,
+      "validation NLL": 1.0205018273076936,
+      "test NLL": 1.0811525904844062,
+      "test Brier": 0.23715178889321778,
+      "AIC": 71810.27358266068
+    },
+    {
+      "curve": "exp + p0",
+      "params": 2.0,
+      "fit NLL": 0.5621878087901367,
+      "validation NLL": 0.5912395614305159,
+      "test NLL": 0.6375857486548121,
+      "test Brier": 0.20970011323332477,
+      "AIC": 45675.013210493125
+    },
+    {
+      "curve": "weibull",
+      "params": 2.0,
+      "fit NLL": 0.49170467961598324,
+      "validation NLL": 0.530100400447567,
+      "test NLL": 0.5585734443263939,
+      "test Brier": 0.18521369028477802,
+      "AIC": 39949.10476264325
+    },
+    {
+      "curve": "weibull + p0",
+      "params": 3.0,
+      "fit NLL": 0.4917046796159819,
+      "validation NLL": 0.5301004022249639,
+      "test NLL": 0.5585734509775818,
+      "test Brier": 0.18521369169210966,
+      "AIC": 39951.10476264314
+    },
+    {
+      "curve": "campaign \u03bb(x)",
+      "params": 661.0,
+      "fit NLL": 0.7214709595802492,
+      "validation NLL": 0.9836684414724094,
+      "test NLL": 1.050017715029812,
+      "test Brier": 0.2040631898380268,
+      "AIC": 59932.85781438029
+    },
+    {
+      "curve": "non-parametric",
+      "params": NaN,
+      "fit NLL": 0.4845975105828455,
+      "validation NLL": 0.5255770747552619,
+      "test NLL": 0.5508559631063866,
+      "test Brier": 0.18313613982168758,
+      "AIC": NaN
+    }
+  ],
+  "prediction_table": [
+    {
+      "label": "y_lc_H",
+      "model": "LR",
+      "ROC AUC": 0.8478656376906599,
+      "PR AUC": 0.10843709163255039,
+      "log loss": 0.05369469103073513
+    },
+    {
+      "label": "y_lc_H",
+      "model": "LGBM",
+      "ROC AUC": 0.845937475001122,
+      "PR AUC": 0.11002398480380203,
+      "log loss": 0.05370204476997555
+    },
+    {
+      "label": "y_all_H",
+      "model": "LR",
+      "ROC AUC": 0.8451273750369751,
+      "PR AUC": 0.1518370032524112,
+      "log loss": 0.07800045146542604
+    },
+    {
+      "label": "y_all_H",
+      "model": "LGBM",
+      "ROC AUC": 0.8435578258649948,
+      "PR AUC": 0.157310207287202,
+      "log loss": 0.07795343743223004
+    }
+  ],
+  "matched_spend": [
+    {
+      "metric": "ULC",
+      "spend": "25%",
+      "LCB \u00b7 LR": "347.5 \u00b1 8.7",
+      "LCB \u00b7 LGBM": "360.0 \u00b1 8.4",
+      "AB \u00b7 LR \u00b7 exp (paper)": "352.7 \u00b1 8.2",
+      "AB \u00b7 LR \u00b7 best": "352.6 \u00b1 8.5",
+      "AB \u00b7 LGBM \u00b7 exp": "365.0 \u00b1 8.4",
+      "AB \u00b7 LGBM \u00b7 best": "363.8 \u00b1 8.4"
+    },
+    {
+      "metric": "ULC",
+      "spend": "50%",
+      "LCB \u00b7 LR": "480.7 \u00b1 10.3",
+      "LCB \u00b7 LGBM": "487.8 \u00b1 10.2",
+      "AB \u00b7 LR \u00b7 exp (paper)": "476.7 \u00b1 10.2",
+      "AB \u00b7 LR \u00b7 best": "479.2 \u00b1 10.4",
+      "AB \u00b7 LGBM \u00b7 exp": "475.8 \u00b1 10.2",
+      "AB \u00b7 LGBM \u00b7 best": "481.9 \u00b1 10.5"
+    },
+    {
+      "metric": "ULC",
+      "spend": "75%",
+      "LCB \u00b7 LR": "534.9 \u00b1 10.8",
+      "LCB \u00b7 LGBM": "537.6 \u00b1 10.9",
+      "AB \u00b7 LR \u00b7 exp (paper)": "508.1 \u00b1 11.8",
+      "AB \u00b7 LR \u00b7 best": "526.8 \u00b1 11.1",
+      "AB \u00b7 LGBM \u00b7 exp": "508.4 \u00b1 12.0",
+      "AB \u00b7 LGBM \u00b7 best": "528.0 \u00b1 11.9"
+    },
+    {
+      "metric": "UA (paper)",
+      "spend": "25%",
+      "LCB \u00b7 LR": "399.8 \u00b1 8.7",
+      "LCB \u00b7 LGBM": "408.5 \u00b1 8.2",
+      "AB \u00b7 LR \u00b7 exp (paper)": "457.2 \u00b1 9.0",
+      "AB \u00b7 LR \u00b7 best": "441.7 \u00b1 8.8",
+      "AB \u00b7 LGBM \u00b7 exp": "466.9 \u00b1 9.1",
+      "AB \u00b7 LGBM \u00b7 best": "449.0 \u00b1 8.9"
+    },
+    {
+      "metric": "UA (paper)",
+      "spend": "50%",
+      "LCB \u00b7 LR": "515.1 \u00b1 10.4",
+      "LCB \u00b7 LGBM": "527.7 \u00b1 10.2",
+      "AB \u00b7 LR \u00b7 exp (paper)": "584.7 \u00b1 11.0",
+      "AB \u00b7 LR \u00b7 best": "565.9 \u00b1 10.8",
+      "AB \u00b7 LGBM \u00b7 exp": "585.8 \u00b1 10.7",
+      "AB \u00b7 LGBM \u00b7 best": "570.7 \u00b1 10.9"
+    },
+    {
+      "metric": "UA (paper)",
+      "spend": "75%",
+      "LCB \u00b7 LR": "549.2 \u00b1 11.2",
+      "LCB \u00b7 LGBM": "554.4 \u00b1 10.9",
+      "AB \u00b7 LR \u00b7 exp (paper)": "578.4 \u00b1 11.9",
+      "AB \u00b7 LR \u00b7 best": "572.9 \u00b1 11.5",
+      "AB \u00b7 LGBM \u00b7 exp": "578.7 \u00b1 11.9",
+      "AB \u00b7 LGBM \u00b7 best": "576.0 \u00b1 11.8"
+    },
+    {
+      "metric": "UA-np",
+      "spend": "25%",
+      "LCB \u00b7 LR": "392.1 \u00b1 8.6",
+      "LCB \u00b7 LGBM": "400.6 \u00b1 8.1",
+      "AB \u00b7 LR \u00b7 exp (paper)": "437.8 \u00b1 8.7",
+      "AB \u00b7 LR \u00b7 best": "428.2 \u00b1 8.6",
+      "AB \u00b7 LGBM \u00b7 exp": "447.9 \u00b1 8.8",
+      "AB \u00b7 LGBM \u00b7 best": "436.2 \u00b1 8.6"
+    },
+    {
+      "metric": "UA-np",
+      "spend": "50%",
+      "LCB \u00b7 LR": "509.9 \u00b1 10.3",
+      "LCB \u00b7 LGBM": "521.8 \u00b1 10.0",
+      "AB \u00b7 LR \u00b7 exp (paper)": "566.0 \u00b1 10.8",
+      "AB \u00b7 LR \u00b7 best": "554.7 \u00b1 10.6",
+      "AB \u00b7 LGBM \u00b7 exp": "566.6 \u00b1 10.5",
+      "AB \u00b7 LGBM \u00b7 best": "558.7 \u00b1 10.7"
+    },
+    {
+      "metric": "UA-np",
+      "spend": "75%",
+      "LCB \u00b7 LR": "547.1 \u00b1 11.1",
+      "LCB \u00b7 LGBM": "552.0 \u00b1 10.8",
+      "AB \u00b7 LR \u00b7 exp (paper)": "571.5 \u00b1 11.7",
+      "AB \u00b7 LR \u00b7 best": "569.5 \u00b1 11.4",
+      "AB \u00b7 LGBM \u00b7 exp": "571.6 \u00b1 11.7",
+      "AB \u00b7 LGBM \u00b7 best": "572.0 \u00b1 11.7"
+    }
+  ],
+  "vs_paper_AB_at_50pct_spend": [
+    {
+      "bidder": "LCB \u00b7 LR",
+      "ULC": "+0.8%  [-1.0%, +2.5%]",
+      "UA (paper)": "-11.9%  [-12.9%, -10.7%]  *",
+      "UA-np": "-9.9%  [-11.0%, -8.6%]  *"
+    },
+    {
+      "bidder": "LCB \u00b7 LGBM",
+      "ULC": "+2.3%  [+0.7%, +4.6%]  *",
+      "UA (paper)": "-9.8%  [-10.8%, -8.4%]  *",
+      "UA-np": "-7.8%  [-8.8%, -6.6%]  *"
+    },
+    {
+      "bidder": "AB \u00b7 LR \u00b7 best",
+      "ULC": "+0.5%  [-0.5%, +1.7%]",
+      "UA (paper)": "-3.2%  [-4.0%, -2.5%]  *",
+      "UA-np": "-2.0%  [-2.8%, -1.3%]  *"
+    },
+    {
+      "bidder": "AB \u00b7 LGBM \u00b7 exp",
+      "ULC": "-0.2%  [-1.3%, +0.7%]",
+      "UA (paper)": "+0.2%  [-0.6%, +0.8%]",
+      "UA-np": "+0.1%  [-0.7%, +0.7%]"
+    },
+    {
+      "bidder": "AB \u00b7 LGBM \u00b7 best",
+      "ULC": "+1.1%  [-0.4%, +2.7%]",
+      "UA (paper)": "-2.4%  [-3.3%, -1.5%]  *",
+      "UA-np": "-1.3%  [-2.1%, -0.4%]  *"
+    }
+  ],
+  "config": {
+    "HORIZON_DAYS": 7,
+    "EXT_TEST_DAYS": 7,
+    "EXT_TRAIN_DAYS": 21,
+    "VAL_DAYS": 2,
+    "SPEND_LEVELS": [
+      0.25,
+      0.5,
+      0.75
+    ],
+    "USER_FRAC": 0.2
+  }
+}
