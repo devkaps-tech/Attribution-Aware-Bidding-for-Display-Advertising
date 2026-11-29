@@ -37,19 +37,19 @@ The standard bidder raises its bid right after someone clicks, because that pers
 
 **1. Bidding less right after a click works.** The attribution bidder delivered **about 14% more value** than the standard bidder when credit is shared fairly across clicks, close to the paper's 12%. It won fewer auctions, mostly the wasteful ones just after a click.
 
-![Average bid after a click](figures/fig5_bid_vs_time_since_click.png)
+![Average bid after a click](results/fig5_bid_vs_time_since_click.png)
 
 *The standard bidder (LCB) doubles its bid right after a click. The attribution bidder (AB) drops to almost zero and recovers over the following day.*
 
 **2. The result holds at every budget.** Comparing bidders at equal spend, the attribution bidder stayed ahead by **5–12%**.
 
-![Value delivered at each level of spend](figures/ext2_efficiency_curves.png)
+![Value delivered at each level of spend](results/ext2_efficiency_curves.png)
 
 **3. The right bidder depends on how the advertiser credits sales.** Judged only on last-click credit, the attribution bidder loses its advantage: it was 12% behind in the paper's original comparison, and level or slightly behind at equal spend. The two goals pull in opposite directions.
 
 **4. Credit doesn't fade the way the paper assumed.** In the public data, about 25% of conversions are still credited 30 days after the last click, instead of fading towards zero. A more flexible curve (Weibull) fits this far better. It made bids recover faster after a click, which helped last-click value slightly but did not improve overall value. **A better-fitting model is not automatically a better decision.**
 
-![Attribution rate by time since click](figures/ext1_curves.png)
+![Attribution rate by time since click](results/ext1_curves.png)
 
 **5. A more complex model didn't help.** LightGBM predicted no better than logistic regression (ROC AUC 0.846 vs 0.848). The signal sits in a few campaign and category features that a simple model already captures.
 
